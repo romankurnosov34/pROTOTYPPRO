@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_main_menu"
+    android:padding="16dp">
+
+<!--    &lt;!&ndash; Заголовок игры &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:id="@+id/title_text"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_centerHorizontal="true"-->
+<!--        android:layout_marginTop="100dp"-->
+<!--        android:text="Космический Енот"-->
+<!--        android:textColor="@color/white"-->
+<!--        android:textSize="36sp"-->
+<!--        android:textStyle="bold"-->
+<!--        android:fontFamily="@font/space_font" />-->
+
+    <!-- Контейнер для кнопок -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Кнопка Играть -->
+        <Button
+            android:id="@+id/play_button"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="Играть"
+            android:textSize="20sp"
+            android:background="@drawable/button_play_selector"
+            android:textColor="@color/white"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Кнопка Выход -->
+        <Button
+            android:id="@+id/exit_button"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="Выход"
+            android:textSize="20sp"
+            android:background="@drawable/button_exit_selector"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+    <!-- Версия игры -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:text="Версия 1.0"
+        android:textColor="@color/white"
+        android:textSize="14sp" />
+
+</RelativeLayout>

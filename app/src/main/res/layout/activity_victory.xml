@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_main_menu"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Заголовок победы -->
+        <TextView
+            android:id="@+id/victory_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="30dp"
+            android:text="ПОБЕДА!"
+            android:textColor="@color/white"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- Сообщение о победе -->
+        <TextView
+            android:id="@+id/victory_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:lineSpacingExtra="8dp"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textAlignment="center" />
+
+        <!-- Статистика -->
+        <TextView
+            android:id="@+id/stats_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            android:background="@drawable/button_continue_selector"
+            android:padding="20dp"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Кнопка возврата в меню -->
+        <Button
+            android:id="@+id/menu_button"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="20dp"
+            android:text="В главное меню"
+            android:textSize="18sp"
+            android:background="@drawable/button_play_selector" />
+
+        <!-- Кнопка информации о продолжении -->
+        <Button
+            android:id="@+id/continue_button"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="50dp"
+            android:text="Узнать о продолжении"
+            android:textSize="18sp"
+            android:background="@drawable/button_continue_selector" />
+
+    </LinearLayout>
+
+</ScrollView>
